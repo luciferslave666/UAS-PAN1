@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nothing OS Pitch Black & Monochrome Palette -->
+    <color name="bg_main">#000000</color>
+    <color name="header_green">#000000</color>
+    <color name="header_green_dark">#000000</color>
+    <color name="header_green_light">#121212</color>
+    <color name="primary_green">#FFFFFF</color>
+    <color name="accent_green">#FF0033</color>          <!-- Nothing Red -->
+    <color name="card_bg">#121212</color>
+    <color name="card_bg_elevated">#1A1A1A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888888</color>
+    <color name="text_tertiary">#555555</color>
+    <color name="pill_inactive">#1A1A1A</color>
+    <color name="on_dark">#FFFFFF</color>
+    <color name="on_dark_secondary">#888888</color>
+
+    <!-- Financial Indicator Colors (Nothing Red & Neon Green) -->
+    <color name="income_green">#00FF66</color>
+    <color name="income_green_bg">#122A1A</color>
+    <color name="expense_red">#FF0033</color>           <!-- Nothing Red -->
+    <color name="expense_red_bg">#2A1215</color>
+    <color name="warning_orange">#FF9900</color>
+    <color name="warning_orange_bg">#2A2012</color>
+    <color name="accent_gold">#FFCC00</color>
+
+    <!-- Nothing OS Specific Tokens -->
+    <color name="nothing_black">#000000</color>
+    <color name="nothing_dark">#121212</color>
+    <color name="nothing_dark_surface">#1A1A1A</color>
+    <color name="nothing_white">#FFFFFF</color>
+    <color name="nothing_white_card">#FFFFFF</color>
+    <color name="nothing_text_dark">#000000</color>
+    <color name="nothing_text_light">#FFFFFF</color>
+    <color name="nothing_text_muted">#777777</color>
+    <color name="nothing_red">#FF0033</color>
+    <color name="nothing_border_dark">#2A2A2A</color>
+    <color name="nothing_border_light">#FFFFFF</color>
+    <color name="nothing_pill_bg">#161616</color>
+
+    <!-- Category Icon Backgrounds (Monochrome / High Contrast) -->
+    <color name="cat_food_bg">#1E1E1E</color>
+    <color name="cat_transport_bg">#1E1E1E</color>
+    <color name="cat_shop_bg">#1E1E1E</color>
+    <color name="cat_income_bg">#1E1E1E</color>
+    <color name="cat_other_bg">#1E1E1E</color>
+    <color name="cat_health_bg">#1E1E1E</color>
+    <color name="cat_entertain_bg">#1E1E1E</color>
+
+    <!-- Category Icon Text Colors -->
+    <color name="cat_food_text">#FFFFFF</color>
+    <color name="cat_transport_text">#FFFFFF</color>
+    <color name="cat_shop_text">#FFFFFF</color>
+    <color name="cat_income_text">#00FF66</color>
+    <color name="cat_other_text">#FFFFFF</color>
+    <color name="cat_health_text">#FFFFFF</color>
+    <color name="cat_entertain_text">#FFFFFF</color>
+
+    <!-- Supplementary & Dividers -->
+    <color name="divider_light">#222222</color>
+    <color name="border_subtle">#2A2A2A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_white_strong">#33FFFFFF</color>
+    <color name="overlay_dark">#E6000000</color>
+</resources>

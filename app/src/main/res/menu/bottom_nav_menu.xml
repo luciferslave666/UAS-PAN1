@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+
+    <item
+        android:id="@+id/nav_transactions"
+        android:icon="@drawable/ic_receipt_long"
+        android:title="Transaksi" />
+
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="Analitik" />
+
+    <item
+        android:id="@+id/nav_categories"
+        android:icon="@drawable/ic_grid_view"
+        android:title="Kategori" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Profil" />
+
+</menu>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.catatDuit.app.ui.dashboard.DashboardFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_transactions"
+        android:name="com.catatDuit.app.ui.transaksi.TransactionsFragment"
+        android:label="Transaksi"
+        tools:layout="@layout/fragment_transactions" />
+
+    <fragment
+        android:id="@+id/nav_analytics"
+        android:name="com.catatDuit.app.ui.analytics.AnalyticsFragment"
+        android:label="Analisis"
+        tools:layout="@layout/fragment_analytics" />
+
+    <fragment
+        android:id="@+id/nav_categories"
+        android:name="com.catatDuit.app.ui.categories.CategoriesFragment"
+        android:label="Kategori"
+        tools:layout="@layout/fragment_categories" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.catatDuit.app.ui.profile.ProfileSettingsFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

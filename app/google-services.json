@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "721821619111",
+    "project_id": "catatduit-ed15c",
+    "storage_bucket": "catatduit-ed15c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:721821619111:android:594020e2228754e2189c82",
+        "android_client_info": {
+          "package_name": "com.catatDuit.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "721821619111-ub37i69j2l250kjtefn1f4r11e40l275.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.catatDuit.app",
+            "certificate_hash": "ff975be8fafb9d07985fb77d4a3cd58962b5be4b"
+          }
+        },
+        {
+          "client_id": "721821619111-11mkfleoja3qtrjb0qc25tqu0u5tcufe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDykDE8AUqjV6-giCGOYTMY1FawMC3X5W4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "721821619111-11mkfleoja3qtrjb0qc25tqu0u5tcufe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

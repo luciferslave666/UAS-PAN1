@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.CatatDuit" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/header_green</item>
+        <item name="colorOnPrimary">@color/on_dark</item>
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="android:colorBackground">@color/bg_main</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorError">@color/expense_red</item>
+        <item name="android:statusBarColor">@color/header_green</item>
+    </style>
+</resources>

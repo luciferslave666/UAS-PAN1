@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bottomsheet_pin_setup.xml — Nothing OS BottomSheet Pengaturan PIN Keamanan
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/nothing_dark"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="36dp">
+
+    <!-- Drag Handle -->
+    <View
+        android:layout_width="44dp"
+        android:layout_height="5dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_nothing_pill_input" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:letterSpacing="0.15"
+        android:text="PIN KEAMANAN"
+        android:textColor="@color/nothing_white"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Enable PIN Switch Row -->
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switch_enable_pin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:letterSpacing="0.02"
+        android:text="Aktifkan Kunci PIN"
+        android:textColor="@color/nothing_white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:thumbTint="@color/nothing_white"
+        app:trackTint="#333333" />
+
+    <!-- PIN Input Container -->
+    <LinearLayout
+        android:id="@+id/layout_pin_inputs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- PIN Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_pin_code"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Masukkan PIN 4 Digit"
+            app:boxCornerRadiusBottomEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusTopStart="16dp"
+            app:boxStrokeColor="@color/nothing_white"
+            app:endIconTint="@color/nothing_white"
+            app:hintTextColor="@color/nothing_text_muted"
+            app:passwordToggleEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_pin_code"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberPassword"
+                android:maxLength="4"
+                android:textColor="@color/nothing_white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Confirm PIN Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_confirm_pin"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Konfirmasi PIN 4 Digit"
+            app:boxCornerRadiusBottomEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusTopStart="16dp"
+            app:boxStrokeColor="@color/nothing_white"
+            app:endIconTint="@color/nothing_white"
+            app:hintTextColor="@color/nothing_text_muted"
+            app:passwordToggleEnabled="true">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_confirm_pin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberPassword"
+                android:maxLength="4"
+                android:textColor="@color/nothing_white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+
+    <!-- Save Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_save_pin"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="24dp"
+        android:letterSpacing="0.1"
+        android:text="[ SIMPAN PENGATURAN PIN ]"
+        android:textAllCaps="true"
+        android:textColor="@color/nothing_black"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/nothing_white"
+        app:cornerRadius="26dp"
+        app:elevation="4dp" />
+
+</LinearLayout>

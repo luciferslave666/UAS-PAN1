@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    fragment_analytics.xml — Nothing OS Analitik Screen
+-->
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nothing_black">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Top Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/nothing_dark"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.15"
+                    android:text="ANALITIK"
+                    android:textColor="@color/nothing_white"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Visualisasi pengeluaran &amp; pemasukan"
+                    android:textColor="@color/nothing_text_muted"
+                    android:textSize="12sp" />
+
+                <!-- Period Toggle Pills -->
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/toggle_period"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    app:checkedButton="@id/btn_period_monthly"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_period_daily"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/toggle_btn_background_selector"
+                        android:letterSpacing="0.05"
+                        android:text="HARIAN"
+                        android:textAllCaps="true"
+                        android:textColor="@color/toggle_btn_text_selector"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="19dp"
+                        app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_period_weekly"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/toggle_btn_background_selector"
+                        android:letterSpacing="0.05"
+                        android:text="MINGGUAN"
+                        android:textAllCaps="true"
+                        android:textColor="@color/toggle_btn_text_selector"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="19dp"
+                        app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_period_monthly"
+                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:backgroundTint="@color/toggle_btn_background_selector"
+                        android:letterSpacing="0.05"
+                        android:text="BULANAN"
+                        android:textAllCaps="true"
+                        android:textColor="@color/toggle_btn_text_selector"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        app:cornerRadius="19dp"
+                        app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            </LinearLayout>
+
+            <!-- Card 1: Pie Chart Distribusi Kategori (Dark Card) -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="16dp"
+                app:cardBackgroundColor="@color/nothing_dark"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#2A2A2A"
+                app:strokeWidth="1.5dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:letterSpacing="0.05"
+                            android:text="DISTRIBUSI KATEGORI"
+                            android:textColor="@color/nothing_white"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/toggle_pie_type"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:checkedButton="@id/btn_pie_expense"
+                            app:selectionRequired="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_pie_expense"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="34dp"
+                                android:backgroundTint="@color/toggle_btn_background_selector"
+                                android:text="KELUAR"
+                                android:textAllCaps="true"
+                                android:textColor="@color/toggle_btn_text_selector"
+                                android:textSize="10sp"
+                                android:textStyle="bold"
+                                app:cornerRadius="17dp"
+                                app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_pie_income"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="34dp"
+                                android:backgroundTint="@color/toggle_btn_background_selector"
+                                android:text="MASUK"
+                                android:textAllCaps="true"
+                                android:textColor="@color/toggle_btn_text_selector"
+                                android:textSize="10sp"
+                                android:textStyle="bold"
+                                app:cornerRadius="17dp"
+                                app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+                        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                    </LinearLayout>
+
+                    <com.github.mikephil.charting.charts.PieChart
+                        android:id="@+id/pie_chart"
+                        android:layout_width="match_parent"
+                        android:layout_height="260dp"
+                        android:layout_marginTop="12dp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Card 2: Bar Chart Tren (Solid White Card for Contrast!) -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginTop="14dp"
+                app:cardBackgroundColor="@color/nothing_white_card"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="6dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0.05"
+                        android:text="TREN PEMASUKAN VS PENGELUARAN"
+                        android:textColor="@color/nothing_black"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Perbandingan arus kas bulanan"
+                        android:textColor="#666666"
+                        android:textSize="11sp" />
+
+                    <com.github.mikephil.charting.charts.BarChart
+                        android:id="@+id/bar_chart"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginTop="14dp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

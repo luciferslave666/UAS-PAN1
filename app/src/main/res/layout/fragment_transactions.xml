@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    fragment_transactions.xml — Nothing OS Riwayat Transaksi Screen
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nothing_black"
+    android:orientation="vertical">
+
+    <!-- Top Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/nothing_dark"
+        android:elevation="0dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="16dp">
+
+        <!-- Title Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:letterSpacing="0.15"
+                android:text="TRANSAKSI"
+                android:textColor="@color/nothing_white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Peta Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_open_map"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:letterSpacing="0.05"
+                android:text="PETA"
+                android:textAllCaps="true"
+                android:textColor="@color/nothing_white"
+                android:textSize="11sp"
+                app:cornerRadius="19dp"
+                app:icon="@drawable/ic_place"
+                app:iconGravity="textStart"
+                app:iconTint="@color/nothing_white"
+                app:strokeColor="#333333"
+                app:strokeWidth="1.5dp" />
+
+        </LinearLayout>
+
+        <!-- Search Bar Capsule -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_nothing_pill_input"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="14dp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/ic_search"
+                app:tint="@color/nothing_text_muted" />
+
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@null"
+                android:hint="Cari transaksi..."
+                android:textColor="@color/nothing_white"
+                android:textColorHint="@color/nothing_text_muted"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Filter Toggle Pills -->
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:id="@+id/toggle_filter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="14dp"
+        app:checkedButton="@id/btn_filter_all"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_filter_all"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="@color/toggle_btn_background_selector"
+            android:letterSpacing="0.05"
+            android:text="SEMUA"
+            android:textAllCaps="true"
+            android:textColor="@color/toggle_btn_text_selector"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:cornerRadius="19dp"
+            app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_filter_income"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="@color/toggle_btn_background_selector"
+            android:letterSpacing="0.05"
+            android:text="PEMASUKAN"
+            android:textAllCaps="true"
+            android:textColor="@color/toggle_btn_text_selector"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:cornerRadius="19dp"
+            app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_filter_expense"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="@color/toggle_btn_background_selector"
+            android:letterSpacing="0.05"
+            android:text="PENGELUARAN"
+            android:textAllCaps="true"
+            android:textColor="@color/toggle_btn_text_selector"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:cornerRadius="19dp"
+            app:strokeColor="@color/toggle_btn_stroke_selector" />
+
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+
+    <!-- Empty State -->
+    <TextView
+        android:id="@+id/tv_empty_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_nothing_card_dark"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="• TIDAK ADA TRANSAKSI DITEMUKAN •"
+        android:textColor="@color/nothing_text_muted"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_all_transactions"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="100dp"
+        tools:listitem="@layout/item_transaction" />
+
+</LinearLayout>
